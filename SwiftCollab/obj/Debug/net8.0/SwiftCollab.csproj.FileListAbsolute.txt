@@ -1,0 +1,14 @@
+A:\SOFT_ARCH\ALGOR\SwiftCollab\bin\Debug\net8.0\SwiftCollab.exe
+A:\SOFT_ARCH\ALGOR\SwiftCollab\bin\Debug\net8.0\SwiftCollab.deps.json
+A:\SOFT_ARCH\ALGOR\SwiftCollab\bin\Debug\net8.0\SwiftCollab.runtimeconfig.json
+A:\SOFT_ARCH\ALGOR\SwiftCollab\bin\Debug\net8.0\SwiftCollab.dll
+A:\SOFT_ARCH\ALGOR\SwiftCollab\bin\Debug\net8.0\SwiftCollab.pdb
+A:\SOFT_ARCH\ALGOR\SwiftCollab\obj\Debug\net8.0\SwiftCollab.GeneratedMSBuildEditorConfig.editorconfig
+A:\SOFT_ARCH\ALGOR\SwiftCollab\obj\Debug\net8.0\SwiftCollab.AssemblyInfoInputs.cache
+A:\SOFT_ARCH\ALGOR\SwiftCollab\obj\Debug\net8.0\SwiftCollab.AssemblyInfo.cs
+A:\SOFT_ARCH\ALGOR\SwiftCollab\obj\Debug\net8.0\SwiftCollab.csproj.CoreCompileInputs.cache
+A:\SOFT_ARCH\ALGOR\SwiftCollab\obj\Debug\net8.0\SwiftCollab.dll
+A:\SOFT_ARCH\ALGOR\SwiftCollab\obj\Debug\net8.0\refint\SwiftCollab.dll
+A:\SOFT_ARCH\ALGOR\SwiftCollab\obj\Debug\net8.0\SwiftCollab.pdb
+A:\SOFT_ARCH\ALGOR\SwiftCollab\obj\Debug\net8.0\SwiftCollab.genruntimeconfig.cache
+A:\SOFT_ARCH\ALGOR\SwiftCollab\obj\Debug\net8.0\ref\SwiftCollab.dll
